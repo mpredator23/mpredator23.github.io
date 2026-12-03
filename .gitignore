@@ -1,0 +1,11 @@
+# Kredensial lokal — JANGAN di-commit
+koneksi.local.php
+**/koneksi.local.php
+*.secrets.php
+.env
+.env.*
+!.env.example
+
+# Konfigurasi PHP lokal / cache
+*.local.php
+!koneksi.example.php
