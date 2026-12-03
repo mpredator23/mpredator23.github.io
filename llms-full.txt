@@ -1,0 +1,513 @@
+# Miftahul Ulum — Sistem Informasi & Machine Learning
+
+> Salinan teks lengkap situs https://mpredator23.github.io/ untuk konsumsi AI. Situs statis Bahasa Indonesia.
+
+# Halaman utama (https://mpredator23.github.io/)
+
+Sarjana Sistem Informasi · Kampar, Riau
+
+Miftahul Ulum.
+
+Machine Learning & Aplikasi Mobile
+
+Saya membangun sistem yang menerjemahkan data menjadi keputusan cepat — mulai dari
+model Random Forest, REST API, hingga aplikasi mobile yang dipakai di lapangan.
+
+Lihat Proyek
+Unduh CV
+
+95,5% Akurasi model
+
+93,8% Cross-validation
+
+91,8% UAT jemaah
+
+Risiko Tinggi
+terdeteksi & diteruskan ke petugas
+
+Tentang
+
+Lulusan Sistem Informasi yang fokus pada dampak nyata.
+
+Sarjana Sistem Informasi dari Universitas Sains dan Teknologi Indonesia (2026) dengan
+minat kuat di bidang teknologi informasi. Terbiasa mengoperasikan komputer serta memiliki
+pengalaman mengorganisir dan mengelola kelompok melalui peran sebagai Kepala Divisi
+Pendidikan Dasar (Kaderisasi Anggota) di organisasi kemahasiswaan WANAPALHI.
+
+Skripsi saya menghasilkan Smart Hajj Monitor — sistem klasifikasi risiko
+kesehatan jemaah haji dan umrah berbasis mobile. Penelitian ini mencakup wawancara
+lapangan, perancangan sistem, pelatihan model machine learning, hingga pengujian
+black box dan User Acceptance Test.
+
+Memiliki fleksibilitas dan kemampuan adaptasi yang tinggi, siap berkontribusi dan terus
+belajar di bidang teknologi informasi.
+
+Fleksibilitas & adaptasi tinggi
+
+Kepemimpinan kelompok
+
+Kemauan belajar
+
+Proyek Unggulan
+
+Skripsi yang menjadi produk
+
+Flutter FastAPI Random Forest MySQL
+
+Smart Hajj Monitor
+
+Sistem klasifikasi risiko kesehatan jemaah haji & umrah berbasis mobile
+untuk monitoring kondisi kesehatan secara real-time.
+
+Jemaah mengisi self-assessment singkat, model Random Forest mengklasifikasikan
+tingkat risiko (Rendah / Sedang / Tinggi) dalam hitungan detik, lalu petugas kesehatan
+menerima peringatan dini di dashboard — lengkap dengan koordinat GPS bila jemaah
+menekan tombol SOS.
+
+95,5% akurasi
+
+0,97 recall risiko tinggi
+
+91,8% UAT jemaah
+
+Studi Kasus
+Kode Sumber
+
+Generative AI
+
+Eksperimen model & riset AI
+
+Kumpulan notebook dari eksplorasi machine learning dan deep learning — mulai dari
+klasifikasi teks, deteksi objek, OCR, hingga pelatihan GAN. Seluruh notebook tersedia
+di repository
+Project-Genertive-AI.
+
+NLP · Klasifikasi
+
+Gen AI — Uji Model AI
+
+Ekstraksi fitur teks, normalisasi, dan klasifikasi spam/ham dengan Logistic Regression — lengkap dengan confusion matrix dan ROC AUC.
+
+Buka notebook ↗
+
+Computer Vision · Deteksi Objek
+
+Pascal VOC Subset
+
+Deteksi objek dengan SSD300 (MobileNetV3/VGG) pada subset Pascal VOC, termasuk Non-Maximum Suppression dan visualisasi bounding box.
+
+Buka notebook ↗
+
+Computer Vision · OCR
+
+Pipeline dan Workflow ORC
+
+Pipeline OCR berbasis OpenCV dan Tesseract: prapemrosesan citra, segmentasi teks, dan ekstraksi teks Bahasa Indonesia.
+
+Buka notebook ↗
+
+NLP · Unsupervised
+
+DL + NLP
+
+Praktikum DL+NLP: klasifikasi teks otomatis dan unsupervised learning pada kumpulan artikel Wikipedia.
+
+Buka notebook ↗
+
+NLP · Sequence
+
+NLP Multi Model
+
+Eksperimen NLP dengan TF-IDF, Naive Bayes, CRF, dan HMM untuk klasifikasi serta pelabelan teks berurutan.
+
+Buka notebook ↗
+
+Deep Learning · Generative
+
+GAN pada MNIST
+
+Pelatihan Generative Adversarial Network dengan PyTorch pada dataset MNIST: generator, discriminator, dan visualisasi evolusi gambar hasil generasi.
+
+Buka notebook ↗
+
+Machine Learning · Klasifikasi
+
+Iris Dataset
+
+Validasi struktur data, normalisasi Z-score, one-hot encoding, dan Softmax Regression pada dataset Iris.
+
+Buka notebook ↗
+
+Keahlian
+
+Yang saya kerjakan
+
+Bahasa Pemrograman
+
+PHP dasar
+
+Python dasar
+
+HTML dasar
+
+XML dasar
+
+SQL dasar
+
+Tools & Platform
+
+Visual Studio menengah
+
+Android Studio dasar
+
+Flutter dasar
+
+Perangkat Perkantoran
+
+Microsoft Word mahir
+
+Microsoft Excel menengah
+
+Microsoft PowerPoint menengah
+
+Desain
+
+Canva menengah
+
+Adobe Photoshop menengah
+
+Pengalaman
+
+Perjalanan & peran
+
+Peserta Magang
+
+Stasiun Meteorologi Kelas I Sultan Syarif Kasim II — Pekanbaru
+
+Program magang di lingkungan Badan Meteorologi, Klimatologi, dan Geofisika.
+
+Kepala Divisi Pendidikan Dasar (Kaderisasi Anggota)
+
+WANAPALHI — Wahana Pencinta Alam dan Lingkungan Hidup, Angkatan Travertine
+
+Bertanggung jawab dalam perencanaan dan pelaksanaan program kaderisasi serta pembinaan anggota baru organisasi.
+
+Pendidikan
+
+Latar akademik
+
+S1 — Sistem Informasi
+
+Lulus 05 Agustus 2026
+
+Fakultas Teknik dan Informatika, Universitas Sains dan Teknologi Indonesia
+
+Skripsi
+Sistem Klasifikasi Kesehatan Jemaah Haji/Umrah Berbasis Mobile Menggunakan Algoritma
+Random Forest untuk Monitoring Kondisi Kesehatan Secara Real Time
+
+Kontak
+
+Mari terhubung.
+
+Terbuka untuk peluang di bidang teknologi informasi, pengembangan aplikasi mobile,
+maupun machine learning.
+
+Email
+mulum166@gmail.com
+
+GitHub
+github.com/mpredator23
+
+LinkedIn
+linkedin.com/in/m-preddy230107
+
+Instagram
+@m.ulumm_
+
+Facebook
+facebook.com/mpredator23
+
+Lokasi
+Kampar, Riau
+
+# Studi kasus Smart Hajj Monitor (https://mpredator23.github.io/projects/smart-hajj-monitor.html)
+
+← Kembali ke portofolio
+
+Skripsi Flutter FastAPI Random Forest MySQL
+
+Smart Hajj Monitor
+
+Sistem klasifikasi risiko kesehatan jemaah haji dan umrah berbasis mobile
+untuk monitoring kondisi kesehatan secara real-time.
+
+Peran Peneliti & Developer
+
+Tahun 2026
+
+Jenis Skripsi / Tugas Akhir
+
+Institusi Universitas Sains dan Teknologi Indonesia
+
+95,5% Akurasi model
+
+93,8% 5-Fold Cross Validation
+
+0,97 Recall risiko tinggi
+
+91,8% Penerimaan pengguna (UAT)
+
+01 — Masalah
+
+Pemantauan masih manual, respons jadi lambat
+
+Di tengah kepadatan massa saat puncak haji, kondisi kesehatan jemaah dapat menurun
+dengan cepat — heatstroke, dehidrasi, hingga serangan jantung. Namun pencatatan
+keluhan masih dilakukan secara manual, sehingga petugas kesehatan tidak memiliki
+gambaran kondisi terkini dan sering terlambat mengetahui siapa yang benar-benar kritis.
+
+Hasil wawancara lapangan
+
+Penelitian ini diawali wawancara dengan tiga jemaah haji/umrah dan staf pembimbing
+di Muhibbah Travel. Temuan utamanya: keluhan kesehatan umumnya disampaikan secara
+lisan, tidak terdokumentasi, dan tidak ada mekanisme peringatan dini.
+
+Pertanyaan penelitiannya: bagaimana mengubah laporan kesehatan yang bersifat
+subjektif menjadi tingkat risiko yang terukur, dan menyampaikannya ke petugas
+sebelum kondisi memburuk?
+
+02 — Solusi
+
+Tiga lapis: input jemaah, klasifikasi, peringatan
+
+1
+
+Jemaah mengisi
+
+Formulir self-assessment berisi sembilan parameter: usia, jenis kelamin, suhu tubuh, gejala, kondisi umum, riwayat penyakit, dan keluhan lain.
+
+→
+
+2
+
+Model mengklasifikasi
+
+Random Forest (100 pohon, max_depth=6 ) memberi label Rendah, Sedang, atau Tinggi beserta probabilitas dan rekomendasi tindakan.
+
+→
+
+3
+
+Petugas menerima
+
+Hasil masuk ke dashboard petugas. Risiko tinggi memicu notifikasi WhatsApp; tombol SOS mengirim koordinat GPS ke peta Pusat Komando.
+
+03 — Arsitektur
+
+Bagaimana sistemnya disusun
+
+Aplikasi Jemaah
+
+Flutter · Provider · GoRouter
+
+Aplikasi Petugas
+
+Flutter · flutter_map · fl_chart
+
+→
+
+REST API
+
+FastAPI · JWT · SQLAlchemy
+
+/auth — login, Google OAuth, RBAC
+
+/assessments — klasifikasi & riwayat
+
+/sos — sinyal darurat + koordinat
+
+/notifications — peringatan dini
+
+→
+
+Random Forest
+
+scikit-learn · joblib
+
+MySQL
+
+users · assessments · sos
+
+WhatsApp Gateway
+
+Fonnte API
+
+04 — Antarmuka
+
+Tampilan aplikasi
+
+Aplikasi Jemaah
+
+Registrasi akun
+
+Login jemaah
+
+Beranda jemaah
+
+Formulir self-assessment
+
+Hasil & rekomendasi AI
+
+Klasifikasi risiko tinggi
+
+Aplikasi Petugas Kesehatan
+
+Login petugas
+
+Beranda petugas
+
+Pusat analisis
+
+Direktori jemaah
+
+Peta Pusat Komando SOS
+
+Profil petugas
+
+Indikator darurat SOS
+
+Notifikasi WhatsApp
+
+05 — Hasil
+
+Performa model
+
+Diuji pada 200 data uji (20% dari 1.000 record), dengan n_estimators=100
+dan max_depth=6.
+
+Kelas Risiko
+
+Precision
+
+Recall
+
+F1-Score
+
+Support
+
+Rendah
+
+1,00
+
+0,40
+
+0,57
+
+10
+
+Sedang
+
+0,92
+
+1,00
+
+0,96
+
+104
+
+Tinggi
+
+1,00
+
+0,97
+
+0,98
+
+86
+
+Akurasi keseluruhan
+
+95,5%
+
+200
+
+Kenapa recall jadi prioritas?
+
+Untuk sistem peringatan dini, kesalahan yang paling berbahaya adalah melewatkan
+jemaah berisiko tinggi. Model mencapai recall 0,97 pada kelas Tinggi — artinya hampir
+seluruh kasus kritis berhasil terjaring.
+
+06 — Pengujian
+
+Bukan hanya model yang diuji
+
+Jenis Pengujian
+
+Cakupan
+
+Hasil
+
+Black Box Testing
+
+Form, klasifikasi, SOS, notifikasi, filter, pencarian
+
+Seluruh fungsi valid
+
+UAT — Jemaah
+
+14 responden (usia 19–70), 7 butir, Skala Likert
+
+91,8% — Sangat Layak
+
+UAT — Petugas
+
+Perwakilan petugas kesehatan, 10 butir
+
+88,0% — Sangat Layak
+
+07 — Tantangan
+
+Yang paling sulit dikerjakan
+
+Menyatukan dua disiplin dalam satu aplikasi
+
+Model machine learning dan aplikasi mobile hidup di dua dunia berbeda. Tantangan
+terbesarnya bukan melatih model, tapi memastikan format data dari form Flutter
+konsisten dengan preprocessor yang dilatih di Python — termasuk urutan kolom
+dan encoding kategori. Solusinya: menyimpan ColumnTransformer bersama
+model, lalu memvalidasi skema input lewat Pydantic sebelum menyentuh model.
+
+Menjaga pengalaman pengguna untuk jemaah lansia
+
+Responden UAT termuda 19 tahun dan tertua 70 tahun. Formulir harus tetap terbaca
+tanpa pelatihan: label besar, warna status yang jelas (hijau/kuning/merah), dan
+rekomendasi tindakan yang ditulis sebagai instruksi konkret — bukan istilah medis.
+
+Membuat alur darurat tetap sederhana
+
+Tombol SOS harus bekerja dalam kondisi panik: satu ketukan, langsung mengirim
+koordinat, dan titik merah muncul di peta petugas. Alur ini diuji lewat black box
+testing bersama alur klasifikasi risiko tinggi.
+
+08 — Limitasi
+
+Apa yang belum selesai
+
+Data simulasi. Dataset dibangkitkan sintetis (1.000 record), bukan rekam medis nyata. Model belum divalidasi secara klinis.
+
+Ketidakseimbangan kelas. Kelas Rendah hanya memiliki 10 sampel uji sehingga recall-nya 0,40. Perlu SMOTE atau penambahan data.
+
+Push notification belum aktif. Integrasi Firebase/FCM masih berupa mock; notifikasi berjalan lewat WhatsApp gateway dan notifikasi lokal.
+
+Skala UAT terbatas. 14 responden jemaah, belum uji lapangan berskala besar.
+
+GPS belum dioptimasi untuk area kepadatan ekstrem seperti Masjidil Haram atau Arafah.
+
+Tautan
+
+Lihat lebih dekat
+
+Kode Sumber
+Abstrak Skripsi
+Hubungi Saya

@@ -21,6 +21,11 @@ Di-hosting melalui GitHub Pages.
 │   ├── img/screenshots/            # tangkapan layar aplikasi
 │   ├── abstrak.pdf                 # abstrak skripsi
 │   └── CV_Miftahul_Ulum.pdf        # curriculum vitae
+├── robots.txt                      # mengizinkan mesin pencari & AI, menunjuk sitemap
+├── sitemap.xml                     # peta situs
+├── llms.txt                        # ringkasan situs untuk AI (llmstxt.org)
+├── llms-full.txt                   # teks lengkap situs untuk AI
+├── 404.html                        # halaman tidak ditemukan (noindex)
 └── .nojekyll                       # menonaktifkan pemrosesan Jekyll
 ```
 

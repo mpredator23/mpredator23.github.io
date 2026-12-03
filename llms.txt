@@ -1,0 +1,51 @@
+# Miftahul Ulum
+
+> Situs portofolio pribadi **Miftahul Ulum, S.Kom.** (username GitHub: mpredator23) — Sarjana Sistem Informasi, Universitas Sains dan Teknologi Indonesia (lulus 5 Agustus 2026), Kampar, Riau, Indonesia. Fokus: Machine Learning, aplikasi mobile, sistem informasi. Situs statis Bahasa Indonesia, dapat dirayapi mesin pencari dan AI. URL: https://mpredator23.github.io/
+
+## Tentang
+
+- Nama: Miftahul Ulum (S.Kom.)
+- Gelar: Sarjana Sistem Informasi (S1), Universitas Sains dan Teknologi Indonesia, Fakultas Teknik dan Informatika
+- Lokasi: Kampar, Riau, Indonesia
+- Keahlian: Machine Learning, Random Forest, Python, Flutter, FastAPI, PHP, SQL/MySQL, HTML, XML, REST API, Generative AI, Deep Learning, NLP, OCR, Computer Vision
+- Peran: Kepala Divisi Pendidikan Dasar (Kaderisasi Anggota), WANAPALHI Angkatan Travertine; Peserta Magang, BMKG Stasiun Meteorologi Kelas I Sultan Syarif Kasim II Pekanbaru
+- Email: mulum166@gmail.com
+
+## Halaman
+
+- [Beranda / portofolio](https://mpredator23.github.io/): profil, proyek unggulan, eksperimen Generative AI, keahlian, pengalaman, pendidikan, kontak
+- [Studi kasus Smart Hajj Monitor](https://mpredator23.github.io/projects/smart-hajj-monitor.html): studi kasus skripsi lengkap — masalah, solusi, arsitektur, hasil, pengujian, tantangan, limitasi
+
+## Proyek unggulan
+
+- **Smart Hajj Monitor** (skripsi, 2026): sistem klasifikasi risiko kesehatan jemaah haji & umrah berbasis mobile. Jemaah mengisi self-assessment (9 parameter); model **Random Forest** (n_estimators=100, max_depth=6) mengklasifikasikan risiko **Rendah/Sedang/Tinggi** + probabilitas + rekomendasi; petugas menerima peringatan dini di dashboard; notifikasi WhatsApp; tombol **SOS** mengirim koordinat GPS ke peta Pusat Komando. Tumpukan: Flutter + FastAPI + JWT + SQLAlchemy + MySQL + scikit-learn. Metrik (200 data uji): akurasi 95,5%, 5-fold CV 93,8%, recall risiko tinggi 0,97, UAT jemaah 91,8%, UAT petugas 88,0%, black-box seluruh fungsi valid. Kode sumber: https://github.com/mpredator23/Smart-Hajj-Monitor
+  - Judul skripsi: Sistem Klasifikasi Kesehatan Jemaah Haji/Umrah Berbasis Mobile Menggunakan Algoritma Random Forest untuk Monitoring Kondisi Kesehatan Secara Real Time
+  - Abstrak: https://mpredator23.github.io/assets/abstrak.pdf
+
+## Generative AI & eksperimen
+
+Notebook di repository https://github.com/mpredator23/Project-Genertive-AI : klasifikasi teks spam/ham (Logistic Regression), deteksi objek SSD300 Pascal VOC, OCR OpenCV+Tesseract Bahasa Indonesia, DL+NLP Wikipedia, NLP TF-IDF/Naive Bayes/CRF/HMM, GAN PyTorch MNIST, dataset Iris Softmax Regression.
+
+## Keahlian
+
+- Bahasa pemrograman: PHP, Python, HTML, XML, SQL
+- Tools & platform: Visual Studio, Android Studio, Flutter
+- Perkantoran: Microsoft Word, Excel, PowerPoint
+- Desain: Canva, Adobe Photoshop
+
+## Kontak & tautan
+
+- Email: mulum166@gmail.com
+- GitHub: https://github.com/mpredator23
+- LinkedIn: https://www.linkedin.com/in/m-preddy230107/
+- Instagram: https://www.instagram.com/m.ulumm_/
+- Facebook: https://www.facebook.com/mpredator23
+- Lokasi: Kampar, Riau, Indonesia
+
+## Optional
+
+- [CV Miftahul Ulum (PDF)](https://mpredator23.github.io/assets/CV_Miftahul_Ulum.pdf)
+- [Abstrak skripsi (PDF)](https://mpredator23.github.io/assets/abstrak.pdf)
+- [Repository situs ini](https://github.com/mpredator23/mpredator23.github.io)
+- [robots.txt](https://mpredator23.github.io/robots.txt)
+- [sitemap.xml](https://mpredator23.github.io/sitemap.xml)
