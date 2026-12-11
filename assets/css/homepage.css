@@ -1,0 +1,119 @@
+/* ============================================================
+   Homepage-only palette: Engineering the Future Horizon
+   ------------------------------------------------------------
+   Scope everything to body.homepage so shared pages keep their
+   existing styling. Source palette supplies seven core colors;
+   translucent variants below reuse those colors without adding hue.
+   ============================================================ */
+
+body.homepage{
+  /* Core palette */
+  --bg:        #071A31;   /* Background */
+  --bg-alt:    #071A31;   /* Background */
+  --surface:   #16375B;   /* Surface */
+  --surface-2: #16375B;   /* Surface */
+  --gold:      #F5C76A;   /* Gold */
+  --gold-soft: #D9B98A;   /* Gold Soft */
+  --green:     #687B68;   /* Green */
+  --text:      #F4F7FC;   /* Text */
+  --muted:     #91A9C4;   /* Muted */
+
+  /* Translucent palette variants */
+  --line:      rgba(245,199,106,.16);   /* Gold */
+  --line-soft: rgba(244,247,252,.08);   /* Text */
+}
+
+/* Global homepage accents */
+.homepage ::selection{background:rgba(245,199,106,.28);color:var(--text)}
+
+/* Navigation */
+.homepage .skip{color:var(--bg)}
+.homepage .nav{background:rgba(7,26,49,.72)}              /* Background */
+.homepage .nav.scrolled{background:rgba(7,26,49,.92)}     /* Background */
+.homepage .nav-links a:hover{background:rgba(244,247,252,.06)} /* Text */
+.homepage .nav-links .nav-cta{color:var(--bg)}
+.homepage .nav-links .nav-cta:hover{color:var(--bg)}
+
+/* Hero */
+.homepage .hero-glow{
+  background:
+    radial-gradient(45% 45% at 22% 30%, rgba(22,55,91,.55), transparent 70%),   /* Surface */
+    radial-gradient(38% 38% at 78% 18%, rgba(245,199,106,.14), transparent 70%); /* Gold */
+}
+.homepage .hero::after{
+  background-image:
+    linear-gradient(rgba(244,247,252,.035) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(244,247,252,.035) 1px,transparent 1px);           /* Text */
+}
+.homepage .eyebrow{background:rgba(245,199,106,.06)}       /* Gold */
+.homepage .dot{box-shadow:0 0 0 4px rgba(245,199,106,.15)} /* Gold */
+.homepage .eyebrow .dot{                                  /* Small Green accent */
+  background:var(--green);
+  box-shadow:0 0 0 4px rgba(104,123,104,.15);             /* Green */
+}
+.homepage .btn-gold{
+  color:var(--bg);
+  box-shadow:0 8px 26px -12px rgba(245,199,106,.75);       /* Gold */
+}
+.homepage .btn-ghost{background:rgba(244,247,252,.03)}     /* Text */
+.homepage .btn-ghost:hover{
+  border-color:rgba(245,199,106,.45);                       /* Gold */
+  background:rgba(245,199,106,.07);                         /* Gold */
+}
+
+/* Profile + Smart Hajj Monitor visual */
+.homepage .profile-photo{
+  box-shadow:
+    0 20px 45px -18px rgba(0,0,0,.95),
+    0 0 0 7px rgba(245,199,106,.1);                         /* Gold */
+}
+.homepage .phone{
+  background:linear-gradient(160deg,var(--surface),var(--bg) 55%,var(--surface));
+  box-shadow:
+    0 40px 80px -30px rgba(0,0,0,.85),
+    0 0 0 1px rgba(245,199,106,.16),                        /* Gold */
+    inset 0 1px 0 rgba(244,247,252,.06);
+}
+.homepage .phone::before{background:radial-gradient(circle,rgba(245,199,106,.16),transparent 62%)} /* Gold */
+.homepage .phone-notch{background:var(--bg)}
+.homepage .float-card{background:rgba(7,26,49,.92)}        /* Background */
+.homepage .float-card strong{color:var(--gold)}
+.homepage .float-dot{
+  background:var(--gold);
+  box-shadow:0 0 0 4px rgba(245,199,106,.18);               /* Gold */
+}
+
+/* Shared sections */
+.homepage .chips li{background:rgba(245,199,106,.05)}       /* Gold */
+
+/* Featured project */
+.homepage .project-card{background:linear-gradient(150deg,var(--surface),var(--bg))}
+.homepage .project-card:hover{border-color:rgba(245,199,106,.34)} /* Gold */
+.homepage .project-media{background:radial-gradient(circle at 50% 20%,rgba(22,55,91,.6),var(--bg))} /* Surface + Background */
+.homepage .project-tags span{background:rgba(245,199,106,.05)} /* Gold */
+
+/* Generative AI */
+.homepage .genai-card{background:linear-gradient(150deg,var(--surface),var(--bg))}
+.homepage .genai-card:hover{border-color:rgba(245,199,106,.4)} /* Gold */
+.homepage .genai-tag{background:rgba(245,199,106,.06)}     /* Gold */
+
+/* Skills */
+.homepage .lvl{background:rgba(244,247,252,.06)}           /* Text */
+
+/* Timeline */
+.homepage .timeline::before{background:linear-gradient(var(--gold),rgba(245,199,106,.05))} /* Gold */
+.homepage .tl-mark{box-shadow:0 0 0 4px rgba(245,199,106,.1)} /* Gold */
+.homepage .edu-link{text-decoration-color:rgba(245,199,106,.35)} /* Gold */
+.homepage .edu-link:hover{text-decoration-color:var(--gold)}
+
+/* Education */
+.homepage .edu-card{background:linear-gradient(140deg,var(--surface),var(--bg))}
+.homepage .badge{color:var(--bg)}
+
+/* Contact */
+.homepage .contact-item{background:rgba(7,26,49,.6)}       /* Background */
+
+/* Mobile navigation */
+@media (max-width:760px){
+  .homepage .nav-links{background:rgba(7,26,49,.98)}       /* Background */
+}
