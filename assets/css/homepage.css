@@ -33,6 +33,7 @@ body.homepage{
 .homepage .nav-links a:hover{background:rgba(244,247,252,.06)} /* Text */
 .homepage .nav-links .nav-cta{color:var(--bg)}
 .homepage .nav-links .nav-cta:hover{color:var(--bg)}
+.homepage .nav-links a.active{background:rgba(244,247,252,.06);color:var(--text)} /* Text */
 
 /* Hero */
 .homepage .hero-glow{

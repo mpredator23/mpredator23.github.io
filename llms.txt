@@ -13,7 +13,12 @@
 
 ## Halaman
 
-- [Beranda / portofolio](https://mpredator23.github.io/): profil, proyek unggulan, eksperimen Generative AI, keahlian, pengalaman, pendidikan, kontak
+- [Beranda / portofolio](https://mpredator23.github.io/): hero + kontak
+- [Tentang](https://mpredator23.github.io/tentang.html): profil, latar akademik, pendidikan
+- [Proyek](https://mpredator23.github.io/proyek.html): proyek unggulan Smart Hajj Monitor
+- [Generative AI](https://mpredator23.github.io/gen-ai.html): eksperimen ML/DL (NLP, deteksi objek, OCR, GAN)
+- [Keahlian](https://mpredator23.github.io/keahlian.html): bahasa pemrograman, tools, perkantoran, desain
+- [Pengalaman](https://mpredator23.github.io/pengalaman.html): magang BMKG dan organisasi WANAPALHI
 - [Studi kasus Smart Hajj Monitor](https://mpredator23.github.io/projects/smart-hajj-monitor.html): studi kasus skripsi lengkap — masalah, solusi, arsitektur, hasil, pengujian, tantangan, limitasi
 
 ## Proyek unggulan

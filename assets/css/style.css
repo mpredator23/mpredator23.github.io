@@ -24,6 +24,8 @@
 
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 
+@view-transition{navigation:auto}
+
 body{
   margin:0;
   background:var(--bg);
@@ -74,6 +76,7 @@ p{margin:0}
   transition:color .2s,background .2s;
 }
 .nav-links a:hover{color:var(--text);background:rgba(234,242,237,.06)}
+.nav-links a.active{color:var(--text);background:rgba(234,242,237,.06)}
 .nav-links .nav-cta{
   color:#08150f;background:var(--gold);font-weight:700;margin-left:.4rem;
 }
