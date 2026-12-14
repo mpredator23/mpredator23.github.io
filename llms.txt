@@ -19,6 +19,7 @@
 - [Generative AI](https://mpredator23.github.io/gen-ai.html): eksperimen ML/DL (NLP, deteksi objek, OCR, GAN)
 - [Keahlian](https://mpredator23.github.io/keahlian.html): bahasa pemrograman, tools, perkantoran, desain
 - [Pengalaman](https://mpredator23.github.io/pengalaman.html): magang BMKG dan organisasi WANAPALHI
+- [Sertifikasi](https://mpredator23.github.io/sertifikasi.html): pelatihan &amp; sertifikasi (Kemnaker RI, 2026)
 - [Studi kasus Smart Hajj Monitor](https://mpredator23.github.io/projects/smart-hajj-monitor.html): studi kasus skripsi lengkap — masalah, solusi, arsitektur, hasil, pengujian, tantangan, limitasi
 
 ## Proyek unggulan
@@ -42,6 +43,10 @@ Notebook di repository https://github.com/mpredator23/Project-Genertive-AI : kla
 - Perkantoran: Microsoft Word, Excel, PowerPoint
 - Desain: Canva, Adobe Photoshop
 - Bahasa: Bahasa Indonesia (ahli), Bahasa Inggris (menengah)
+
+## Sertifikasi
+
+- Pelatihan Project-Based Learning "Pengoperasian Tools Generative AI untuk Konten Digital dan Bisnis" (200 jam), Satuan Pelayanan Pelatihan Vokasi dan Produktivitas Pekanbaru, Kementerian Ketenagakerjaan RI, 2026. No. sertifikat: 261126CAF99374. Halaman: https://mpredator23.github.io/sertifikasi.html
 
 ## Kontak & tautan
 
