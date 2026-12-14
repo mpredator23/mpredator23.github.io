@@ -65,7 +65,7 @@ p{margin:0}
 .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:72px}
 
 .brand{display:flex;align-items:center;gap:.65rem;font-weight:700;letter-spacing:-.01em}
-.brand img{width:34px;height:34px;object-fit:cover;object-position:center 22%;border-radius:50%}
+.brand img{width:34px;height:34px;object-fit:cover;object-position:center 22%;border-radius:50%;border:2px solid var(--gold);box-shadow:0 0 0 3px rgba(212,175,55,.12)}
 .brand span{font-size:.98rem}
 
 .nav-links{display:flex;align-items:center;gap:.35rem}
