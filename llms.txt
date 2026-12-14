@@ -38,6 +38,7 @@ Notebook di repository https://github.com/mpredator23/Project-Genertive-AI : kla
 - Tools & platform: Visual Studio, Android Studio, Flutter
 - Perkantoran: Microsoft Word, Excel, PowerPoint
 - Desain: Canva, Adobe Photoshop
+- Bahasa: Bahasa Inggris (menengah)
 
 ## Kontak & tautan
 
