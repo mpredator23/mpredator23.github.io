@@ -34,11 +34,14 @@ Notebook di repository https://github.com/mpredator23/Project-Genertive-AI : kla
 
 ## Keahlian
 
-- Bahasa pemrograman: PHP, Python, HTML, XML, SQL
-- Tools & platform: Visual Studio, Android Studio, Flutter
+- Machine learning & data: scikit-learn, Pandas, Jupyter Notebook, Random Forest, OpenCV, PyTorch
+- Backend & API: Node.js, Express, FastAPI, REST API, MySQL, PostgreSQL, whatsapp-web.js, Google Sheets API
+- Bahasa pemrograman: Python, JavaScript, HTML/CSS, SQL, PHP, Dart, XML
+- Tools & platform: Git/GitHub, Visual Studio, GitHub Actions, Android Studio, Flutter
+- Soft skills: kepemimpinan kelompok, adaptasi, komunikasi teknis, manajemen waktu
 - Perkantoran: Microsoft Word, Excel, PowerPoint
 - Desain: Canva, Adobe Photoshop
-- Bahasa: Bahasa Inggris (menengah)
+- Bahasa: Bahasa Indonesia (ahli), Bahasa Inggris (menengah)
 
 ## Kontak & tautan
 

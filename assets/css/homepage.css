@@ -136,6 +136,18 @@ body.homepage{
 /* Contact */
 .homepage .contact-item{background:rgba(7,26,49,.6)}       /* Background */
 
+/* Skills page lead */
+.homepage .skills-lead{
+  color:var(--muted);max-width:64ch;margin:-1.2rem 0 2.4rem;
+}
+.homepage .skills-lead strong{color:var(--text);font-weight:600}
+.homepage .skills-lead a{
+  color:var(--gold-soft);text-decoration:underline;
+  text-decoration-color:var(--line);text-underline-offset:3px;
+  transition:color .2s,text-decoration-color .2s;
+}
+.homepage .skills-lead a:hover{color:var(--gold);text-decoration-color:var(--gold)}
+
 /* Mobile navigation */
 @media (max-width:760px){
   .homepage .nav-links{background:rgba(7,26,49,.98)}       /* Background */
