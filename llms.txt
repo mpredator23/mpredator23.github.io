@@ -8,7 +8,7 @@
 - Gelar: Sarjana Sistem Informasi (S1), Universitas Sains dan Teknologi Indonesia, Fakultas Teknik dan Informatika
 - Lokasi: Kampar, Riau, Indonesia
 - Keahlian: Machine Learning, Random Forest, Python, Flutter, FastAPI, PHP, SQL/MySQL, HTML, XML, REST API, Generative AI, Deep Learning, NLP, OCR, Computer Vision
-- Peran: Kepala Divisi Pendidikan Dasar (Kaderisasi Anggota), WANAPALHI Angkatan Travertine; Peserta Magang, BMKG Stasiun Meteorologi Kelas I Sultan Syarif Kasim II Pekanbaru
+- Peran: Peserta OJT (Project-Based Learning), PT Telkom Indonesia (Persero) Tbk Wilayah Riau, Divisi Indibiz, Pekanbaru (18 Nov – 11 Des 2026); Kepala Divisi Pendidikan Dasar (Kaderisasi Anggota), WANAPALHI Angkatan Travertine; Peserta Magang, BMKG Stasiun Meteorologi Kelas I Sultan Syarif Kasim II Pekanbaru
 - Email: mulum166@gmail.com
 
 ## Halaman
