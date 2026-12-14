@@ -142,6 +142,7 @@ p{margin:0}
   will-change:transform;
 }
 .btn:hover{transform:translateY(-2px)}
+.btn.is-disabled{opacity:.45;pointer-events:none;cursor:not-allowed;filter:grayscale(.3)}
 .btn-gold{background:var(--gold);color:#08150f;box-shadow:0 8px 26px -12px rgba(212,175,55,.75)}
 .btn-gold:hover{background:var(--gold-soft)}
 .btn-ghost{border-color:var(--line);color:var(--text);background:rgba(234,242,237,.03)}
@@ -230,6 +231,7 @@ p{margin:0}
   transition:border-color .3s var(--ease),transform .3s var(--ease);
 }
 .project-card:hover{border-color:rgba(212,175,55,.34);transform:translateY(-3px)}
+.project-card + .project-card{margin-top:1.5rem}
 .project-card > *{min-width:0}
 
 .project-media{position:relative;background:radial-gradient(circle at 50% 20%,rgba(15,76,58,.6),#061410);display:flex;align-items:center;justify-content:center;padding:2.2rem}

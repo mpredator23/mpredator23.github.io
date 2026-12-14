@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Proyek — Miftahul Ulum</title>
-<meta name="description" content="Proyek unggulan Miftahul Ulum: Smart Hajj Monitor, sistem klasifikasi risiko kesehatan jemaah haji dan umrah berbasis Random Forest dan Flutter.">
+<meta name="description" content="Proyek Miftahul Ulum: Smart Hajj Monitor (klasifikasi risiko kesehatan jemaah haji berbasis Random Forest) dan WhatsApp Bulk Message Broadcast.">
 <meta name="author" content="Miftahul Ulum">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://mpredator23.github.io/proyek.html">
 <meta property="og:title" content="Proyek — Miftahul Ulum">
-<meta property="og:description" content="Smart Hajj Monitor: sistem klasifikasi risiko kesehatan jemaah haji berbasis Random Forest, FastAPI, dan Flutter.">
+<meta property="og:description" content="Smart Hajj Monitor dan WhatsApp Bulk Message Broadcast — proyek yang saya bangun.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://mpredator23.github.io/proyek.html">
 <meta property="og:site_name" content="Miftahul Ulum">
@@ -64,7 +64,7 @@
   <section id="proyek" class="section section-alt">
     <div class="wrap">
       <p class="kicker">Proyek Unggulan</p>
-      <h2 class="section-title">Skripsi yang menjadi produk</h2>
+      <h2 class="section-title">Yang saya bangun</h2>
 
       <article class="project-card reveal">
         <div class="project-media">
@@ -93,6 +93,55 @@
           <div class="project-actions">
             <a class="btn btn-gold" href="projects/smart-hajj-monitor.html">Studi Kasus</a>
             <a class="btn btn-ghost" href="https://github.com/mpredator23/Smart-Hajj-Monitor" target="_blank" rel="noopener">Kode Sumber</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-media">
+          <div class="wa-mock" role="img" aria-label="Pratinjau pesan broadcast WhatsApp dengan personalisasi nama dan laporan terkirim">
+            <div class="wa-mock-head">
+              <span class="wa-avatar"></span>
+              <strong>Broadcast WhatsApp</strong>
+              <small>50 penerima</small>
+            </div>
+            <div class="wa-bubble">
+              Halo <em>{Nama}</em>, tagihan sebesar <em>{Tagihan}</em> jatuh tempo <em>{Tempo}</em>.
+              <span class="wa-meta">09:41 ✓✓</span>
+            </div>
+            <div class="wa-bubble">
+              Ini adalah pesan otomatis, anda tidak perlu membalas pesan ini.
+              <span class="wa-meta">09:42 ✓✓</span>
+            </div>
+            <div class="wa-report">
+              <span><b class="ok">48</b> terkirim</span>
+              <span><b class="fail">2</b> gagal</span>
+            </div>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-tags">
+            <span>Node.js</span><span>Express</span><span>WhatsApp Web</span><span>Google Sheets</span>
+          </div>
+          <h3>WhatsApp Bulk Broadcast</h3>
+          <p class="project-sub">
+            Kirim pesan WhatsApp massal dengan satu klik dari Google Sheet,
+            file Excel/CSV, atau input manual.
+          </p>
+          <p>
+            Daftar penerima diambil dari Google Sheet atau file Excel/CSV lalu nomornya
+            dinormalisasi otomatis ke format Indonesia (62...). Pesan dikirim dengan
+            personalisasi variabel <em>{Kolom}</em>, hingga dua lampiran, jeda acak agar
+            aman dari pemblokiran, dan laporan PDF di akhir proses.
+          </p>
+          <ul class="metrics">
+            <li><strong>50</strong><span>penerima/hari (gratis)</span></li>
+            <li><strong>2</strong><span>lampiran per pesan</span></li>
+            <li><strong>5–15</strong><span>detik jeda acak</span></li>
+          </ul>
+          <div class="project-actions">
+            <span class="btn btn-gold is-disabled" aria-disabled="true">Demo</span>
+            <span class="btn btn-ghost is-disabled" aria-disabled="true">Kode Sumber</span>
           </div>
         </div>
       </article>

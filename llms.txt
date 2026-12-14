@@ -26,6 +26,7 @@
 - **Smart Hajj Monitor** (skripsi, 2026): sistem klasifikasi risiko kesehatan jemaah haji & umrah berbasis mobile. Jemaah mengisi self-assessment (9 parameter); model **Random Forest** (n_estimators=100, max_depth=6) mengklasifikasikan risiko **Rendah/Sedang/Tinggi** + probabilitas + rekomendasi; petugas menerima peringatan dini di dashboard; notifikasi WhatsApp; tombol **SOS** mengirim koordinat GPS ke peta Pusat Komando. Tumpukan: Flutter + FastAPI + JWT + SQLAlchemy + MySQL + scikit-learn. Metrik (200 data uji): akurasi 95,5%, 5-fold CV 93,8%, recall risiko tinggi 0,97, UAT jemaah 91,8%, UAT petugas 88,0%, black-box seluruh fungsi valid. Kode sumber: https://github.com/mpredator23/Smart-Hajj-Monitor
   - Judul skripsi: Sistem Klasifikasi Kesehatan Jemaah Haji/Umrah Berbasis Mobile Menggunakan Algoritma Random Forest untuk Monitoring Kondisi Kesehatan Secara Real Time
   - Abstrak: https://mpredator23.github.io/assets/abstrak.pdf
+- **WhatsApp Bulk Message Broadcast**: website lokal untuk broadcast pesan WhatsApp massal dari Google Sheet, Excel/CSV, atau input manual. Normalisasi nomor Indonesia (62...), personalisasi variabel {Kolom}, hingga 2 lampiran per pesan, jeda acak 5–15 detik, kuota 50 penerima/hari untuk akun gratis, dan laporan PDF. Tumpukan: Node.js + Express + whatsapp-web.js + Puppeteer + Google Sheets API + PostgreSQL. Repo: https://github.com/mpredator23/Whatsapp-Bulk-Message-Broadcast-
 
 ## Generative AI & eksperimen
 
