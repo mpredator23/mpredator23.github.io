@@ -311,6 +311,7 @@ p{margin:0}
   background:linear-gradient(140deg,var(--surface),#0a2018);
   border:1px solid var(--line);border-radius:22px;padding:2.2rem 2.4rem;
 }
+.edu-card + .edu-card{margin-top:1.2rem}
 .edu-head{display:flex;flex-wrap:wrap;align-items:center;gap:1rem;justify-content:space-between;margin-bottom:.4rem}
 .edu-head h3{font-size:1.3rem}
 .badge{font-size:.75rem;font-weight:700;color:#08150f;background:var(--gold);padding:.28rem .7rem;border-radius:999px}

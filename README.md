@@ -29,6 +29,15 @@ Di-hosting melalui GitHub Pages.
 └── .nojekyll                       # menonaktifkan pemrosesan Jekyll
 ```
 
+## Konvensi kartu sertifikat (`sertifikasi.html`)
+
+- Kartu terbaru selalu di paling atas.
+- Gunakan pola `article.edu-card` (lihat komentar TEMPLATE di `sertifikasi.html`).
+- Badge: `Lulus · YYYY` untuk pelatihan, `Selesai · YYYY` untuk magang/program.
+- Isi `edu-thesis`: program → tanggal/durasi → nomor sertifikat, masing-masing di baris terpisah (`<br>`).
+- Tampilkan nomor sertifikat saja; jangan NIM, tanda tangan, atau data pribadi.
+- Setiap menambah kartu, perbarui `description` dan `og:description` di `<head>`.
+
 ## Menjalankan secara lokal
 
 Cukup buka `index.html` di peramban, atau jalankan server statis:
